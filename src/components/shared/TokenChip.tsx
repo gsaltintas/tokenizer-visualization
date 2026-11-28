@@ -68,7 +68,7 @@ export function TokenBytesLabel({ hex }: { hex: string }) {
 
 function Tooltip({ token, note }: { token: TokenInfo; note?: string }) {
   return (
-    <div className="absolute z-50 bottom-full left-1/2 -translate-x-1/2 mb-1 px-2 py-1 bg-gray-900 text-white text-xs rounded shadow-lg whitespace-nowrap">
+    <div className="absolute z-50 bottom-full left-1/2 -translate-x-1/2 mb-1 px-2 py-1 bg-neutral-900 text-white text-xs rounded shadow-lg whitespace-nowrap">
       <div>ID: {token.id}</div>
       <div>Bytes: {token.byte_length}</div>
       <div>Hex: {token.token_bytes_hex}</div>

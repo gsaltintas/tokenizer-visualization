@@ -196,7 +196,7 @@ function SummaryTable({ results }: { results: TokenizerPretokenization[] }) {
                   </button>
                 )}
                 {openRegex === r.tokenizer_id && r.regex_pattern && (
-                  <pre className="mt-1 p-2 bg-gray-900 text-green-300 rounded whitespace-pre-wrap break-all max-w-md">
+                  <pre className="mt-1 p-2 bg-neutral-900 text-green-300 rounded whitespace-pre-wrap break-all max-w-md">
                     {r.regex_pattern}
                   </pre>
                 )}
