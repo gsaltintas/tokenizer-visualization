@@ -166,7 +166,7 @@ export function PreTokenizeView() {
                   {showRegex ? 'Hide' : 'Show'} regex pattern
                 </button>
                 {showRegex && (
-                  <pre className="mt-2 p-3 bg-gray-900 text-green-300 text-xs rounded overflow-x-auto whitespace-pre-wrap break-all">
+                  <pre className="mt-2 p-3 bg-neutral-900 text-green-300 text-xs rounded overflow-x-auto whitespace-pre-wrap break-all">
                     {data.regex_pattern}
                   </pre>
                 )}

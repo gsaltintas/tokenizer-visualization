@@ -66,7 +66,7 @@ export function LanguageView() {
                   data={treemapData}
                   dataKey="size"
                   nameKey="name"
-                  stroke="#fff"
+                  stroke="var(--surface, #fff)"
                 >
                   <Tooltip
                     content={({ payload }) => {

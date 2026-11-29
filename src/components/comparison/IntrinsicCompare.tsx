@@ -215,11 +215,11 @@ function FloresCompare({ tokenizerIds }: { tokenizerIds: string[] }) {
             <p className="text-xs text-gray-500 mb-3">Lower means better compression for that language.</p>
             <ResponsiveContainer width="100%" height={320}>
               <BarChart data={chartData} barCategoryGap="20%" barGap={2}>
-                <CartesianGrid vertical={false} stroke="#e5e7eb" />
-                <XAxis dataKey="language" tick={{ fontSize: 11, fill: '#52514e' }} interval={0} angle={-35} textAnchor="end" height={60} tickLine={false} axisLine={{ stroke: '#d1d5db' }} />
-                <YAxis tick={{ fontSize: 11, fill: '#52514e' }} tickLine={false} axisLine={false} width={44} />
+                <CartesianGrid vertical={false} stroke="var(--color-gray-200)" />
+                <XAxis dataKey="language" tick={{ fontSize: 11, fill: 'var(--color-gray-600)' }} interval={0} angle={-35} textAnchor="end" height={60} tickLine={false} axisLine={{ stroke: 'var(--color-gray-300)' }} />
+                <YAxis tick={{ fontSize: 11, fill: 'var(--color-gray-600)' }} tickLine={false} axisLine={false} width={44} />
                 <Tooltip
-                  cursor={{ fill: '#f3f4f6' }}
+                  cursor={{ fill: 'var(--color-gray-100)' }}
                   formatter={(v) => (typeof v === 'number' ? v.toFixed(3) : String(v))}
                   contentStyle={{ fontSize: 12 }}
                 />
