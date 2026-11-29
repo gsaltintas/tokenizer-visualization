@@ -35,18 +35,21 @@ export function ComparisonView() {
     queryKey: ['overlap', comparisonIds],
     queryFn: () => getOverlap(comparisonIds),
     enabled: comparisonIds.length >= 2 && tab === 'overlap',
+    staleTime: Infinity,
   });
 
   const { data: tokenizeData, isLoading: tokenizeLoading } = useQuery({
     queryKey: ['compareTokenize', comparisonIds, debouncedText],
     queryFn: () => compareTokenize(comparisonIds, debouncedText),
     enabled: comparisonIds.length >= 2 && tab === 'tokenize' && debouncedText.length > 0,
+    staleTime: Infinity,
   });
 
   const { data: efficiencyData, isLoading: efficiencyLoading } = useQuery({
     queryKey: ['efficiency', comparisonIds],
     queryFn: () => compareEfficiency(comparisonIds),
     enabled: comparisonIds.length >= 2 && tab === 'efficiency',
+    staleTime: Infinity,
   });
 
   if (comparisonIds.length < 2) {

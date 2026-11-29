@@ -115,21 +115,23 @@ export function Sidebar() {
       {expanded && loadedTokenizers.length > 1 && (
         <div className="px-4 py-3 border-t">
           <p className="text-xs font-medium text-gray-500 mb-2">Compare (select 2+)</p>
-          <div className="space-y-1">
-            {loadedTokenizers.map((t) => (
-              <label
-                key={t.id}
-                className="flex items-center gap-2 text-xs cursor-pointer hover:bg-gray-50 px-2 py-1 rounded"
-              >
-                <input
-                  type="checkbox"
-                  checked={comparisonIds.includes(t.id)}
-                  onChange={() => toggleComparison(t.id)}
-                  className="rounded border-gray-300"
-                />
-                <span className="truncate">{t.name}</span>
-              </label>
-            ))}
+          <div className="max-h-48 overflow-auto">
+            <div className="space-y-1 w-max min-w-full">
+              {loadedTokenizers.map((t) => (
+                <label
+                  key={t.id}
+                  className="flex items-center gap-2 text-xs cursor-pointer hover:bg-gray-50 px-2 py-1 rounded whitespace-nowrap"
+                >
+                  <input
+                    type="checkbox"
+                    checked={comparisonIds.includes(t.id)}
+                    onChange={() => toggleComparison(t.id)}
+                    className="rounded border-gray-300 shrink-0"
+                  />
+                  <span>{t.name}</span>
+                </label>
+              ))}
+            </div>
           </div>
         </div>
       )}

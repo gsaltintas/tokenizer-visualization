@@ -44,9 +44,7 @@ function App() {
   }, []);
 
   const addLoadedTokenizer = useCallback((tok: TokenizerInfo) => {
-    setLoadedTokenizers((prev) =>
-      prev.some((t) => t.id === tok.id) ? prev.map((t) => (t.id === tok.id ? tok : t)) : [...prev, tok]
-    );
+    setLoadedTokenizers((prev) => [tok, ...prev.filter((t) => t.id !== tok.id)]);
   }, []);
 
   const removeLoadedTokenizer = useCallback((id: string) => {
